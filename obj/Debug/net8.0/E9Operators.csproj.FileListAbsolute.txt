@@ -1,0 +1,14 @@
+/Users/davve/coding/forsbergs/c#/E9Operators/bin/Debug/net8.0/E9Operators
+/Users/davve/coding/forsbergs/c#/E9Operators/bin/Debug/net8.0/E9Operators.deps.json
+/Users/davve/coding/forsbergs/c#/E9Operators/bin/Debug/net8.0/E9Operators.runtimeconfig.json
+/Users/davve/coding/forsbergs/c#/E9Operators/bin/Debug/net8.0/E9Operators.dll
+/Users/davve/coding/forsbergs/c#/E9Operators/bin/Debug/net8.0/E9Operators.pdb
+/Users/davve/coding/forsbergs/c#/E9Operators/obj/Debug/net8.0/E9Operators.GeneratedMSBuildEditorConfig.editorconfig
+/Users/davve/coding/forsbergs/c#/E9Operators/obj/Debug/net8.0/E9Operators.AssemblyInfoInputs.cache
+/Users/davve/coding/forsbergs/c#/E9Operators/obj/Debug/net8.0/E9Operators.AssemblyInfo.cs
+/Users/davve/coding/forsbergs/c#/E9Operators/obj/Debug/net8.0/E9Operators.csproj.CoreCompileInputs.cache
+/Users/davve/coding/forsbergs/c#/E9Operators/obj/Debug/net8.0/E9Operators.dll
+/Users/davve/coding/forsbergs/c#/E9Operators/obj/Debug/net8.0/refint/E9Operators.dll
+/Users/davve/coding/forsbergs/c#/E9Operators/obj/Debug/net8.0/E9Operators.pdb
+/Users/davve/coding/forsbergs/c#/E9Operators/obj/Debug/net8.0/E9Operators.genruntimeconfig.cache
+/Users/davve/coding/forsbergs/c#/E9Operators/obj/Debug/net8.0/ref/E9Operators.dll
